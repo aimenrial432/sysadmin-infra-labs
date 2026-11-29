@@ -1,0 +1,32 @@
+﻿name: CI - Log Sentinel Test Suite
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - '05-blueteam-security-labs/automation/01-log-sentinel/**'
+      - '.github/workflows/ci-log-sentinel.yml'
+  pull_request:
+    branches: [ main ]
+    paths:
+      - '05-blueteam-security-labs/automation/01-log-sentinel/**'
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: 05-blueteam-security-labs/automation/01-log-sentinel
+
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install pytest
+      - name: Run pytest
+        run: pytest -v
