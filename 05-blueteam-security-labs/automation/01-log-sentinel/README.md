@@ -1,6 +1,6 @@
 # SysOps & Security Toolkit
 
-[![CI - Test Suite](https://github.com/aimenrial432/sysadmin-infra-labs/05-blueteam-security-labs/automation/01-log-sentinel/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/aimenrial432/sysadmin-infra-labs/05-blueteam-security-labs/automation/01-log-sentinel/actions/workflows/ci.yml)
+[![CI - Test Suite](https://github.com/aimenrial432/sysadmin-infra-labs/actions/workflows/ci-log-sentinel.yml/badge.svg)](https://github.com/aimenrial432/sysadmin-infra-labs/actions/workflows/ci-log-sentinel.yml)
 ![Python](https://img.shields.io/badge/Python-3.12%20%7C%203.13-blue?logo=python&logoColor=white)
 ![Architecture](https://img.shields.io/badge/Architecture-Streaming%20Generators-success)
 
