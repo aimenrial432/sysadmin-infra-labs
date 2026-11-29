@@ -10,7 +10,7 @@ Each laboratory includes a full architectural breakdown, step-by-step configurat
 
 | ID | Laboratory | Key Objectives | Stack & Tools | Status |
 | :--- | :--- | :--- | :--- | :--- |
-| **01** | [SSH Hardening, UFW & Fail2Ban](./01-ssh-ufw-hardening) | Enforce Ed25519 key authentication, migrate SSH to a non-standard port, configure default-deny perimeter firewalling, deploy active brute-force banning, and automate runtime security auditing | Ubuntu Server 22.04, OpenSSH, UFW, Fail2Ban, `unattended-upgrades`, Bash | Completed |
+| **01** | [SSH Hardening, UFW & Fail2Ban](./01-ssh-ufw-fail2ban) | Enforce Ed25519 key authentication, migrate SSH to a non-standard port, configure default-deny perimeter firewalling, deploy active brute-force banning, and automate runtime security auditing | Ubuntu Server 22.04, OpenSSH, UFW, Fail2Ban, `unattended-upgrades`, Bash | Completed |
 | **02** | *Kernel Hardening & Mandatory Access Control* | Harden kernel parameters via `sysctl`, enforce AppArmor/SELinux profiles, and audit privileged binaries | Linux Kernel, `sysctl`, AppArmor, `auditd` | 🚧 Planned |
 
 ---
