@@ -22,8 +22,8 @@ Each module is documented with a structured operational approach covering archit
 
 | ID | Automation | Description | Technologies | Status |
 | :--- | :--- | :--- | :--- | :--- |
-| **04-A** | [AWS Core IAM Setup](./04-aws-localstack-automation/core-iam-setup) | Automated provisioning & auditing of IAM users, groups, and least-privilege policies via LocalStack init/shutdown hooks | AWS CLI, IAM, Docker Compose, Bash | Active |
-| **05-A** | [Log Sentinel (SSH Triage Engine)](./05-blueteam-security-labs/automations/01-log-sentinel) | Streaming log triage engine using chained Python generators (`yield`) with $O(1)$ memory overhead, brute-force aggregation, and JSON reporting | Python, Generators (`yield`), `pytest`, JSON | Active |
+| **04-A** | [AWS Core IAM Setup](./04-aws-localstack-automation/automation/core-iam-setup) | Automated provisioning & auditing of IAM users, groups, and least-privilege policies via LocalStack init/shutdown hooks | AWS CLI, IAM, Docker Compose, Bash | Active |
+| **05-A** | [Log Sentinel (SSH Triage Engine)](./05-blueteam-security-labs/automation/01-log-sentinel) | Streaming log triage engine using chained Python generators (`yield`) with $O(1)$ memory overhead, brute-force aggregation, and JSON reporting | Python, Generators (`yield`), `pytest`, JSON | Active |
 
 ---
 
