@@ -14,7 +14,7 @@ Each module is documented with a structured operational approach covering archit
 | **02** | VLAN Network Segmentation & Inter-VLAN Routing | Cisco IOS, VLANs, 802.1Q, DHCP, ACLs | Networking (CCNA) | 🚧 Coming Soon |
 | **03** | Secure Deployment with Reverse Proxy & TLS/PKI | Docker, Nginx, OpenSSL / PKI, Linux | Infrastructure & Web | 📋 Planned |
 | **04** | [AWS Cloud Simulation Labs (LocalStack)](./04-aws-localstack-automation/labs) | AWS CLI, EC2, LocalStack, Docker | Cloud Architecture | In Progress |
-| **05** | [Blue Team Defensive Security Labs](./05-blueteam-security-labs/labs) | Linux, Log Analysis, Threat Detection | Defensive Security | 🚧 Coming Soon |
+| **05** | [Blue Team Defensive Security Labs](./05-blueteam-security-labs/labs) | Linux, Log Analysis, Threat Detection | Defensive Security | In Progress |
 
 ---
 
