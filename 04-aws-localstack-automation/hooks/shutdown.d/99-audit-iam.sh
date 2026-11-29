@@ -1,7 +1,7 @@
 #!/bin/bash
 set -e
 
-OUT_DIR="/opt/lab-output"
+OUT_DIR="/opt/output"
 mkdir -p "$OUT_DIR"
 
 export AWS_ACCESS_KEY_ID=test

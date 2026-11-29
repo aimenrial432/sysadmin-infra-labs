@@ -11,5 +11,5 @@ services:
     volumes:
       - "./hooks/ready.d:/etc/localstack/init/ready.d"
       - "./hooks/shutdown.d:/etc/localstack/init/shutdown.d"
-      - "./output:/opt/lab-output"
+      - "./output:/opt/output"
       - "/var/run/docker.sock:/var/run/docker.sock"

@@ -1,7 +1,7 @@
 #!/bin/bash
 set -e
 
-OUT_DIR="/opt/lab-output"
+OUT_DIR="/opt/output"
 mkdir -p "$OUT_DIR"
 
 # Wrapper directo sobre AWS CLI para evitar el warning de deprecacion de awslocal
