@@ -1,37 +1,37 @@
-# SysOps & Security Toolkit
+# 🛡️ Automation 05-A: Log Sentinel (Streaming SSH Triage Engine)
 
 [![CI - Test Suite](https://github.com/aimenrial432/sysadmin-infra-labs/actions/workflows/ci-log-sentinel.yml/badge.svg)](https://github.com/aimenrial432/sysadmin-infra-labs/actions/workflows/ci-log-sentinel.yml)
 ![Python](https://img.shields.io/badge/Python-3.12%20%7C%203.13-blue?logo=python&logoColor=white)
 ![Architecture](https://img.shields.io/badge/Architecture-Streaming%20Generators-success)
 
-A modular collection of lightweight, dependency-minimal Python CLI utilities designed for system administration, network diagnostics, and defensive log triage.
+Lightweight, zero-dependency Python CLI utility designed for defensive log triage and brute-force detection on Linux authentication logs (`/var/log/auth.log`).
 
-## Architecture
+Built around chained Python generators (`yield`) to process multi-gigabyte log files with constant memory overhead (`O(1)` file buffering), validated via an automated `pytest` suite in GitHub Actions.
 
-The repository is organized by operational domain, with isolated unit tests mirroring the module structure:
+---
+
+## 🏗️ Architecture
 
 ```text
-sysops-toolkit/
-├── .github/workflows/       # Automated CI test pipeline
+01-log-sentinel/
 ├── security/
-│   └── log_sentinel/        # Streaming SSH authentication log analyzer
-├── sample_data/             # Sanitized log fixtures for local testing
+│   └── log_sentinel/        # Streaming SSH authentication log analyzer package
+├── sample_data/             # Sanitized log fixtures for local testing & CI
 ├── tests/
-│   └── security/            # Unit tests for security modules
-└── pyproject.toml           # Pytest and project configuration
+│   └── security/            # Unit tests for streaming & detection logic
+└── pyproject.toml           # Pytest and package configuration
 ```
 
-## Modules
+### Lazy Processing Pipeline
+* **Stream & Parse (`stream_lines` -> `parse_ssh_events`):** Reads log lines lazily without loading the entire file into RAM and extracts failed authentication attempts (`Failed password`, `Invalid user`).
+* **Threshold Detection (`detect_bruteforce`):** Aggregates failed attempts per source IP, deduplicates targeted usernames, and automatically escalates alert severity to `CRITICAL` whenever `root` is targeted.
+* **Structured Reporting:** Outputs clean terminal summaries alongside ANSI-free JSON reports ready for SIEM ingestion or automated incident response.
 
-### 1. `security/log_sentinel`
+---
 
-A streaming log triage engine built with chained Python generators (`yield`) to process large authentication logs with constant memory overhead (`O(1)` file buffering).
+## ⚙️ Usage
 
-- **Lazy Pipeline:** `stream_lines` -> `parse_ssh_events` -> `detect_bruteforce`
-- **Detection Logic:** Aggregates failed login attempts per source IP, deduplicates targeted usernames, and escalates alert severity to `CRITICAL` when `root` is targeted.
-- **Reporting:** Outputs structured terminal alerts and clean, ANSI-free JSON reports.
-
-#### Usage
+From the `01-log-sentinel/` directory:
 
 ```bash
 python -m security.log_sentinel.main \
@@ -40,7 +40,9 @@ python -m security.log_sentinel.main \
   -o reports/sentinel_report.json
 ```
 
-## Running Tests
+---
+
+## 🧪 Running Tests
 
 ```bash
 pytest -v
