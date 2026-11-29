@@ -10,7 +10,7 @@ Each module is documented with a structured operational approach covering archit
 
 | ID | Lab | Technologies | Domain | Status |
 | :--- | :--- | :--- | :--- | :--- |
-| **01** | [SSH Hardening, UFW & Automated Auditing](./01-linux-hardening-ssh-ufw) | Linux, OpenSSH, UFW, Fail2Ban, Bash | Systems & Hardening | In Progress |
+| **01** | [SSH Hardening, UFW & Automated Auditing](./01-linux-hardening-ssh-ufw/labs) | Linux, OpenSSH, UFW, Fail2Ban, Bash | Systems & Hardening | In Progress |
 | **02** | VLAN Network Segmentation & Inter-VLAN Routing | Cisco IOS, VLANs, 802.1Q, DHCP, ACLs | Networking (CCNA) | 🚧 Coming Soon |
 | **03** | Secure Deployment with Reverse Proxy & TLS/PKI | Docker, Nginx, OpenSSL / PKI, Linux | Infrastructure & Web | 📋 Planned |
 | **04** | [AWS Cloud Simulation Labs (LocalStack)](./04-aws-localstack-automation/labs) | AWS CLI, EC2, LocalStack, Docker | Cloud Architecture | In Progress |
