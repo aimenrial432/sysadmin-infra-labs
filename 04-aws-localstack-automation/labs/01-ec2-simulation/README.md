@@ -207,7 +207,7 @@ To validate legacy Windows SSH workflows, the private key was converted and test
 
 **Verification:** Authenticated automatically as `ec2-user` using `imported-openssh-key` without a password prompt, confirming `whoami` and `httpd` package status inside the PuTTY terminal:
 
-![PuTTY SSH Session Verification](C:\aws-labs\ec2-lab/putty_connection_success.png)
+![PuTTY SSH Session Verification](./putty_connection_success.png)
 
 ---
 
