@@ -10,7 +10,7 @@ All laboratories in this directory run on top of the shared local runtime provis
 
 | ID | Laboratory | Key Objectives | AWS Services & Tools | Status |
 | :--- | :--- | :--- | :--- | :--- |
-| **01** | [EC2 Compute & Networking Simulation](./01-ec2-simulation) | Provision virtual compute instances, configure custom VPC/Security Groups, inject SSH key pairs, and bootstrap web services via User Data | EC2, VPC, Security Groups, AWS CLI v2, LocalStack | In Progress |
+| **01** | [EC2 Compute & Networking Simulation](./01-ec2-simulation) | Provision virtual compute instances, configure custom VPC/Security Groups, inject SSH key pairs, and bootstrap web services via User Data | EC2, VPC, Security Groups, AWS CLI v2, LocalStack | ✅ Completed |
 | **02** | *S3 Storage, Versioning & Bucket Policies* | Enforce bucket-level access policies, server-side encryption, lifecycle rules, and cross-role access validation | S3, IAM Policies, AWS CLI v2, LocalStack | 🚧 Planned |
 
 ---
