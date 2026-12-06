@@ -8,7 +8,7 @@ Modular cloud engineering block focused on local AWS infrastructure emulation us
 
 | ID | Lab | Description | Technologies | Status |
 | :--- | :--- | :--- | :--- | :--- |
-| **01** | [EC2 Compute & Networking Simulation](./labs/01-ec2-simulation) | Provisioning virtual compute instances, custom VPC/Security Groups, key-pair injection, and web service bootstrapping in LocalStack | AWS CLI v2, EC2, VPC, Security Groups, LocalStack | In Progress |
+| **01** | [EC2 Compute & Networking Simulation](./labs/01-ec2-simulation) | Provisioning virtual compute instances, custom VPC/Security Groups, key-pair injection, and web service bootstrapping in LocalStack | AWS CLI v2, EC2, VPC, Security Groups, LocalStack | ✅ Completed |
 
 ---
 
